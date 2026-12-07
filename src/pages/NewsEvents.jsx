@@ -5,6 +5,14 @@ import { X, ExternalLink } from "lucide-react";
 
 export const newsColumn1 = [
   {
+    id: "n-20261207-project-exhibition-inauguration-vdit",
+    title: "ಇಂದು ಪ್ರಾಜೆಕ್ಟ್ ಪ್ರದರ್ಶನ ಉದ್ಘಾಟನೆ: ಕೆಎಲ್‌ಎಸ್ ವಿಡಿಐಟಿ ಅಂತಿಮ ವರ್ಷದ ವಿದ್ಯಾರ್ಥಿಗಳ ಪ್ರಾಜೆಕ್ಟ್ ಪ್ರದರ್ಶನ",
+    category: "Events",
+    date: "07-12-2026",
+    newspaper: "Print Media",
+    image: "/newspaper/07-12-2026_project_exhibition_inauguration_vdit.jpg",
+  },
+  {
     id: "n-20261204-kannada-prabha-cyber-crime-awareness",
     title: "ಸೈಬರ್ ವಂಚಕರಿಂದ ದೂರವಿರಿ: ಕೆಎಲ್‌ಎಸ್ ವಿಡಿಐಟಿಯಲ್ಲಿ ಸೈಬರ್ ಅಪರಾಧಗಳ ಕುರಿತು ಜಾಗೃತಿ ಕಾರ್ಯಕ್ರಮ - ಕನ್ನಡಪ್ರಭ",
     category: "Events",
