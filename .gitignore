@@ -1,0 +1,70 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Production builds
+/build
+/dist
+
+# Environment files (keep *.example templates)
+.env
+.env.*
+*.env
+!.env.example
+!env.local.example
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+live_homepage*.html
+
+# Backups and editor/office lock files
+*.backup
+*.backup-*
+*.bak
+*.~lock.*
+*#
+
+# IDE, OS, and AI agent folders
+.DS_Store
+.idea/
+.vscode/
+.agents/
+.codex/
+.emergent/
+
+# Documents, media, and archive assets (keep code & config only)
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.bmp
+*.tiff
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.mp3
+*.wav
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
