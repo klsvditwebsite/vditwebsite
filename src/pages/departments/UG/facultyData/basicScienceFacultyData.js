@@ -422,6 +422,44 @@ const facultyData = {
       "linkedin": "",
       "irins": "",
       "recognition": []
+    },
+    {
+      "id": "f-sandeep-p-netalkar",
+      "name": "Dr. Sandeep P. Netalkar",
+      "designation": "Assistant Professor",
+      "role": "Assistant Professor",
+      "qualification": "M.Sc., Ph.D., K-SET",
+      "qualifications": "M.Sc., Ph.D., K-SET",
+      "image": "/FacultyCImages/DR_sandeep_netalkar_BSH.jpg",
+      "email": "spn@klsvdit.edu.in",
+      "phone": "+91 99009 18604",
+      "showPhone": false,
+      "experience": "9 years",
+      "description": "Dr. Sandeep P. Netalkar is an Assistant Professor of Chemistry at KLS VDIT, Haliyal. He obtained his Master's degree in Chemistry from Karnatak University, Dharwad, in 2009, securing a Gold Medal, and completed his Ph.D. from the same university in 2016. He worked as a Project Staff member at CSIR-National Chemical Laboratory (NCL), Pune, from 2016 to 2017. He has over nine years of teaching experience and has published more than 19 research papers, receiving over 600 citations. His research profile includes an h-index of 12 and an i10-index of 16.",
+      "bio": "Dr. Sandeep P. Netalkar is an Assistant Professor of Chemistry at KLS VDIT, Haliyal. He obtained his Master's degree in Chemistry from Karnatak University, Dharwad, in 2009, securing a Gold Medal, and completed his Ph.D. from the same university in 2016. He worked as a Project Staff member at CSIR-National Chemical Laboratory (NCL), Pune, from 2016 to 2017. He has over nine years of teaching experience and has published more than 19 research papers, receiving over 600 citations. His research profile includes an h-index of 12 and an i10-index of 16.",
+      "specializations": [
+        "Organometallic catalysis",
+        "N-heterocyclic carbenes",
+        "Single Crystal X-ray diffraction studies"
+      ],
+      "areas": [
+        "Organometallic catalysis",
+        "N-heterocyclic carbenes",
+        "Single Crystal X-ray diffraction studies"
+      ],
+      "courses": [
+        "Engineering Chemistry"
+      ],
+      "publications": 19,
+      "projects": 0,
+      "linkedin": "https://www.linkedin.com/in/dr-sandeep-prakash-netalkar-9202a126?utm_source=share_via&utm_content=profile&utm_medium=member_android",
+      "irins": "",
+      "vidwan": "https://vidwan.inflibnet.ac.in/v2/experience-information",
+      "recognition": [
+        "2010 – Recipient of Prof. E. S. Jayadevappa’s 60th Birthday commemorative Gold Medal for securing 1st Rank in M.Sc.",
+        "2010-2015 – Awarded INSPIRE Fellowship by Department of Science & Technology, Government of India for standing highest in M.Sc. and undertaking research under the Assured Opportunity for Research Career (AORC) scheme of DST.",
+        "Qualified Karnataka State Eligibility Test (K-SET) for Assistant Professorship (2014)"
+      ]
     }
   ]
 };

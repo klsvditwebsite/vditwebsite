@@ -12,12 +12,14 @@ const chemistryFacultyNames = {
   "f-vinod-naik": "Dr. Vinod Naik",
   "f-sneha-s-kulkarni": "Dr. Sneha S. Kulkarni",
   "f-g-s-kurdekar": "Dr. G. S. Kurdekar",
+  "f-sandeep-p-netalkar": "Dr. Sandeep P. Netalkar",
 };
 
 const facultyOrder = [
   "f-vinod-naik",
   "f-sneha-s-kulkarni",
   "f-g-s-kurdekar",
+  "f-sandeep-p-netalkar",
 ];
 
 const getOrderedFacultyMembers = (members = []) => [
@@ -66,8 +68,8 @@ export const programme = {
     "The Chemistry department offers Engineering Chemistry as a core subject for all first-year engineering students. The curriculum covers physical, organic, and inorganic chemistry topics directly linked to real-world engineering applications including corrosion, water treatment, polymers, fuels, and electrochemistry.",
   departmentOverview,
   dashboard: [
-    ["Faculty Members", "03"],
-    ["Faculty with Ph.D.", "03"],
+    ["Faculty Members", "04"],
+    ["Faculty with Ph.D.", "04"],
     ["Laboratories", "01"],
     ["Students Enrolled", "510+"],
   ],
@@ -102,8 +104,8 @@ export const programme = {
         "Key Topics",
         "Electrochemistry, Corrosion & Corrosion Control, Polymers, Fuels & Combustion, Engineering Materials, Instrumental Methods of Analysis, Sensors.",
       ],
-      ["Faculty Strength", "3"],
-      ["Ph.D. Holders", "3"],
+      ["Faculty Strength", "4"],
+      ["Ph.D. Holders", "4"],
       [
         "Research Areas",
         "Green Chemistry, Nano-catalysis, Polymer Synthesis, Environmental Chemistry, Coordination compounds.",

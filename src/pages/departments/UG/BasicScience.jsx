@@ -8,6 +8,7 @@ import basicScienceFacultyData from "./facultyData/basicScienceFacultyData";
 const facultyOrder = [
   "f-sneha-s-kulkarni",
   "f-g-s-kurdekar",
+  "f-sandeep-p-netalkar",
   "f-sameer-m-galagali",
   "f-m-s-sannaikar",
   "f-mallikarjun-k-patil",

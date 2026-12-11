@@ -2,6 +2,24 @@
 
 export const announcements = [
   {
+    id: "utthan-network-2026",
+    text: "KLS VDIT, Haliyal is delighted to be a part of the UTTHAN Network — Office of Principal Scientific Adviser to the Government of India",
+    description: "KLS VDIT, Haliyal has joined the UTTHAN Network (Upscaling Tier-2 and Tier-3 Higher Education Institutions for Holistic Advancement of the Nation) under the Office of Principal Scientific Adviser to the Government of India.",
+    date: "December 8, 2026",
+    image: "/flyers/utthan_network_psa_govt_of_india_2026.jpg",
+    link: "/announcement/utthan-network-2026",
+    highlight: true,
+    body: [
+      "KLS Vishwanathrao Deshpande Institute of Technology (KLS VDIT), Haliyal is delighted to be a part of the UTTHAN Network — an initiative of the Office of the Principal Scientific Adviser to the Government of India.",
+      "UTTHAN (Upscaling Tier-2 and Tier-3 Higher Education Institutions for Holistic Advancement of the Nation) aims to strengthen higher education institutions across five key pillars:",
+      "• Capacity Building",
+      "• Research Collaborations",
+      "• Industry Engagement",
+      "• Mentorship",
+      "• Access to Emerging Technologies"
+    ]
+  },
+  {
     id: "recruitment-2026-12",
     text: "📢 Appointments: Applications invited for Network System Analyst / Administrator & Driver (Notification No: KLSVDIT/2026/12)",
     description: "Applications are invited from eligible candidates in the prescribed format for the posts of Network System Analyst / Administrator and Driver.",

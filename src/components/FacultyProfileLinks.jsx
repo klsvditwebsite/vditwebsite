@@ -39,26 +39,30 @@ const FacultyProfileLinks = ({ faculty, linkedinUrl, irinsUrl, vidwanUrl, varian
       >
         <Linkedin aria-hidden="true" />
       </a>
-      <a
-        href={profileLinks.irins || PLACEHOLDER_PROFILE_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Open IRINS profile"
-        title="IRINS"
-        className="faculty-profile-link"
-      >
-        IRINS
-      </a>
-      {/* <a
-        href={profileLinks.vidwan || PLACEHOLDER_PROFILE_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Open VIDWAN profile"
-        title="VIDWAN"
-        className="faculty-profile-link"
-      >
-        VIDWAN
-      </a> */}
+      {profileLinks.irins && profileLinks.irins !== PLACEHOLDER_PROFILE_URL && (
+        <a
+          href={profileLinks.irins}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open IRINS profile"
+          title="IRINS"
+          className="faculty-profile-link"
+        >
+          IRINS
+        </a>
+      )}
+      {profileLinks.vidwan && profileLinks.vidwan !== PLACEHOLDER_PROFILE_URL && (
+        <a
+          href={profileLinks.vidwan}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Open VIDWAN profile"
+          title="VIDWAN"
+          className="faculty-profile-link"
+        >
+          VIDWAN
+        </a>
+      )}
     </div>
   );
 };

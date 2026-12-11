@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { Linkedin, Facebook, Instagram, Youtube, Twitter } from "lucide-react";
 import Logo from "./Logo";
+import VisitorCounter from "./VisitorCounter";
 
 const Footer = () => {
   return (
@@ -117,13 +118,16 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-brand/15 text-xs text-[#3a3a3a]/80 flex flex-col md:flex-row justify-between gap-3">
+        <div className="mt-12 pt-6 border-t border-brand/15 text-xs text-[#3a3a3a]/80 flex flex-col md:flex-row items-start md:items-center justify-between gap-3">
           <span>
             © 2026 KLS Vishwanathrao Deshpande Institute of Technology, Haliyal
           </span>
-          <span>
-            A Karnatak Law Society Initiative · Affiliated to VTU, Belagavi
-          </span>
+          <div className="flex flex-wrap items-center gap-3 md:gap-4">
+            <VisitorCounter />
+            <span>
+              A Karnatak Law Society Initiative · Affiliated to VTU, Belagavi
+            </span>
+          </div>
         </div>
       </div>
     </footer>

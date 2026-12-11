@@ -56,12 +56,20 @@ const staffLeads = [
 ];
 
 const staff = [
-  { sl: "1", name: "Mr. Vadiraj Udupi", designation: "Foreman", contact: "9900600160" },
-  { sl: "2", name: "Mr. Jagadish Bendigeri", designation: "Instructor", contact: "9986592090" },
-  { sl: "3", name: "Mr. Tanaji", designation: "Assistant Instructor", contact: "9945223643" },
-  { sl: "4", name: "Mr. Sahadev Madar", designation: "Attender", contact: "08282-220261" },
-  { sl: "5", name: "Mr. Nagesh Melinmani", designation: "Attender", contact: "7975753832" },
-  { sl: "6", name: "Mr. Namdev Pagoji", designation: "Peon", contact: "8880627678" },
+  {
+    sl: "1",
+    name: "Mr. Rahul P. Deshpande",
+    qualification: "B.E in ECE",
+    designation: "Network System Administrator",
+    contact: "7026443712",
+    email: "rdeshpande@klsvdit.edu.in",
+  },
+  { sl: "2", name: "Mr. Vadiraj Udupi", designation: "Foreman", contact: "9900600160" },
+  { sl: "3", name: "Mr. Jagadish Bendigeri", designation: "Instructor", contact: "9986592090" },
+  { sl: "4", name: "Mr. Tanaji", designation: "Assistant Instructor", contact: "9945223643" },
+  { sl: "5", name: "Mr. Sahadev Madar", designation: "Attender", contact: "08282-220261" },
+  { sl: "6", name: "Mr. Nagesh Melinmani", designation: "Attender", contact: "7975753832" },
+  { sl: "7", name: "Mr. Namdev Pagoji", designation: "Peon", contact: "8880627678" },
 ];
 
 const infrastructure = [
@@ -268,12 +276,28 @@ const ComputerCentre = () => {
                     </tr>
                   </thead>
                   <tbody>
-                    {staff.map(({ sl, name, designation, contact }) => (
+                    {staff.map(({ sl, name, qualification, designation, contact, email }) => (
                       <tr key={sl}>
                         <td className="border border-brand/20 px-4 py-3 font-semibold">{sl}</td>
-                        <td className="border border-brand/20 px-4 py-3">{name}</td>
+                        <td className="border border-brand/20 px-4 py-3">
+                          <div>{name}</div>
+                          {qualification && (
+                            <div className="text-xs text-[#2a2a2a]/70 mt-0.5">{qualification}</div>
+                          )}
+                        </td>
                         <td className="border border-brand/20 px-4 py-3">{designation}</td>
-                        <td className="border border-brand/20 px-4 py-3">{contact}</td>
+                        <td className="border border-brand/20 px-4 py-3">
+                          <div>{contact}</div>
+                          {email && (
+                            <a
+                              href={`mailto:${email}`}
+                              className="inline-flex items-center gap-1 text-xs text-brand hover:underline mt-0.5 break-all"
+                            >
+                              <Mail size={12} className="shrink-0" />
+                              {email}
+                            </a>
+                          )}
+                        </td>
                       </tr>
                     ))}
                   </tbody>

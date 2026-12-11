@@ -5,6 +5,38 @@ import { X, ExternalLink } from "lucide-react";
 
 export const newsColumn1 = [
   {
+    id: "n-20261211-janamadhyama-ai-workshop-vdit",
+    title: "ಆರ್ಟಿಫಿಶಿಯಲ್ ಇಂಟೆಲಿಜೆನ್ಸ್ ಕಾರ್ಯಾಗಾರ ಯಶಸ್ವಿ ಸಂಪನ್ನ - ಜನಮಾಧ್ಯಮ",
+    category: "Events",
+    date: "11-12-2026",
+    newspaper: "Janamadhyama",
+    image: "/newspaper/11-12-2026_janamadhyama_ai_workshop_vdit.jpg",
+  },
+  {
+    id: "n-20261211-print-pg-certificate-course-vdit",
+    title: "ಸ್ನಾತಕೋತ್ತರ ಪದವಿ ಪ್ರಮಾಣ ಪತ್ರ ಕೋರ್ಸ್ ಪೂರ್ಣ: ವಿಡಿಐಟಿ ಪ್ರಾಧ್ಯಾಪಕರಾದ ಪ್ರೊ. ನ್ಯಾನ್ಸಿ ಪಿ. ಹಾಗೂ ಪ್ರೊ. ಕಾಂಚನ ಕೆ. ಸಾಧನೆ",
+    category: "Achievements",
+    date: "11-12-2026",
+    newspaper: "Print Media",
+    image: "/newspaper/11-12-2026_print_pg_certificate_course_vdit_faculty.jpg",
+  },
+  {
+    id: "n-20261210-lokadhwani-vdit-faculty-cyber-security-achievement",
+    title: "ವಿಡಿಐಟಿ ಪ್ರಾಧ್ಯಾಪಕರ ಸಾಧನೆ: ಪ್ರೊ. ನ್ಯಾನ್ಸಿ ಪಿ ಹಾಗೂ ಪ್ರೊ. ಕಾಂಚನ್ ಕೆ ಸೈಬರ್ ಭದ್ರತೆ ಸ್ನಾತಕೋತ್ತರ ಪದವಿ ಪ್ರಮಾಣ ಪತ್ರ ಕೋರ್ಸ್ ಪೂರ್ಣ - ಲೋಕಧ್ವನಿ",
+    category: "Achievements",
+    date: "10-12-2026",
+    newspaper: "Lokadhwani",
+    image: "/newspaper/10-12-2026_lokadhwani_vdit_faculty_iiit_cyber_security_pg_cert.jpg",
+  },
+  {
+    id: "n-20261208-tatvanishtha-entrepreneurship-program-vdit",
+    title: "ಕಲ್ಪನೆಗಳನ್ನು ಉತ್ಪನ್ನಗಳಾಗಿ ಪರಿವರ್ತಿಸಿ ಉದ್ಯಮಿಗಳಾಗಿ: ಪ್ರವರ್ ಹೆಗಡೆ - ತತ್ವನಿಷ್ಠ",
+    category: "Events",
+    date: "08-12-2026",
+    newspaper: "Tatvanishtha",
+    image: "/newspaper/08-12-2026_tatvanishtha_entrepreneurship_program_vdit.jpg",
+  },
+  {
     id: "n-20261207-project-exhibition-inauguration-vdit",
     title: "ಇಂದು ಪ್ರಾಜೆಕ್ಟ್ ಪ್ರದರ್ಶನ ಉದ್ಘಾಟನೆ: ಕೆಎಲ್‌ಎಸ್ ವಿಡಿಐಟಿ ಅಂತಿಮ ವರ್ಷದ ವಿದ್ಯಾರ್ಥಿಗಳ ಪ್ರಾಜೆಕ್ಟ್ ಪ್ರದರ್ಶನ",
     category: "Events",
@@ -35,42 +67,34 @@ export const newsColumn1 = [
     date: "25-11-2026",
     newspaper: "Loka Suddi",
     image: "/newspaper/25-11-2026_loka_suddi_academic_administrative_audit.jpg",
-  },
-  {
-    id: "n-20261122-vijayavani-umang-2-0-cultural-fest",
-    title: "ಉಮಂಗ್ 2.0 ಸಾಂಸ್ಕೃತಿಕ ಉತ್ಸವ: ಸಂಜನಾ ಧವಳೆಗೆ ಅತ್ಯುತ್ತಮ ವಿದ್ಯಾರ್ಥಿ ಪುರಸ್ಕಾರ - ವಿಜಯವಾಣಿ",
-    category: "Events",
-    date: "22-11-2026",
-    newspaper: "Vijayavani",
-    image: "/newspaper/22-11-2026_vijayavani_umang_2_0_cultural_fest_awards.jpg",
-  },
-  {
-    id: "n-20261122-udayavani-sanjana-dhavale-best-student",
-    title: "ಕೆಎಲ್‌ಎಸ್ ವಿಡಿಐಟಿಯ ಅತ್ಯುತ್ತಮ ವಿದ್ಯಾರ್ಥಿಯಾಗಿ ಸಂಜನಾ ಧವಳೆ ಸನ್ಮಾನ - ಉದಯವಾಣಿ",
-    category: "Achievements",
-    date: "22-11-2026",
-    newspaper: "Udayavani",
-    image: "/newspaper/22-11-2026_udayavani_sanjana_dhavale_best_student_award.jpg",
-  },
-  {
-    id: "n-20261120-tatvanishtha-tanushree-bharatanatyam-award",
-    title: "ಅಂತಾರಾಷ್ಟ್ರೀಯ ಭರತನಾಟ್ಯ ಸ್ಪರ್ಧೆಯಲ್ಲಿ ತನುಶ್ರೀಗೆ ಪ್ರಶಸ್ತಿ - ತತ್ವನಿಷ್ಠ",
-    category: "Achievements",
-    date: "20-11-2026",
-    newspaper: "Tatvanishtha",
-    image: "/newspaper/20-11-2026_tatvanishtha_tanushree_international_bharatanatyam_award.jpg",
-  },
-  {
-    id: "n-20261120-hosa-diganta-tanushree-bharatanatyam-award",
-    title: "ಅಂತಾರಾಷ್ಟ್ರೀಯ ಭರತನಾಟ್ಯ ಸ್ಪರ್ಧೆ: ತನುಶ್ರೀಗೆ ಪುರಸ್ಕಾರ - ಹೊಸ ದಿಗಂತ",
-    category: "Achievements",
-    date: "20-11-2026",
-    newspaper: "Hosa Diganta",
-    image: "/newspaper/20-11-2026_hosa_diganta_tanushree_international_bharatanatyam_award.jpg",
   }
 ];
 
 export const newsColumn2 = [
+  {
+    id: "n-20261211-samadarshi-ai-workshop-vdit",
+    title: "ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಸಮರ್ಪಕ ಬಳಕೆ ಕುರಿತು ಪ್ರಾಯೋಗಿಕ ಕಾರ್ಯಾಗಾರ - ಸಮದರ್ಶಿ",
+    category: "Events",
+    date: "11-12-2026",
+    newspaper: "Samadarshi",
+    image: "/newspaper/11-12-2026_samadarshi_ai_workshop_vdit.jpg",
+  },
+  {
+    id: "n-20261210-janamadhyama-vdit-faculty-cyber-security-achievement",
+    title: "ಪಿಜಿ ಕೋರ್ಸ್: ವಿಡಿಐಟಿ ಪ್ರಾಧ್ಯಾಪಕರ ಸಾಧನೆ - ಜನಮಾಧ್ಯಮ",
+    category: "Achievements",
+    date: "10-12-2026",
+    newspaper: "Janamadhyama",
+    image: "/newspaper/10-12-2026_janamadhyama_vdit_faculty_iiit_cyber_security_pg_cert.jpg",
+  },
+  {
+    id: "n-20261208-janamadhyama-entrepreneurship-program-vdit",
+    title: "ಹಳಿಯಾಳ: ವಿಡಿಐಟಿಯಲ್ಲಿ ಉದ್ಯಮಶೀಲತೆ ಮಾಹಿತಿ ಕಾರ್ಯಕ್ರಮ ಯಶಸ್ವಿ - ಜನಮಾಧ್ಯಮ",
+    category: "Events",
+    date: "08-12-2026",
+    newspaper: "Janamadhyama",
+    image: "/newspaper/08-12-2026_janamadhyama_entrepreneurship_program_vdit.jpg",
+  },
   {
     id: "n-20261204-cyber-crime-social-media-awareness",
     title: "ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ಹಂಚಿಕೊಳ್ಳದಿರಿ: ಕೆಎಲ್‌ಎಸ್ ವಿಡಿಐಟಿಯಲ್ಲಿ ಸೈಬರ್ ಅಪರಾಧ ಜಾಗೃತಿ ಕಾರ್ಯಕ್ರಮ",
@@ -102,42 +126,50 @@ export const newsColumn2 = [
     date: "23-11-2026",
     newspaper: "Konkan Vahini",
     image: "/newspaper/23-11-2026_konkana_vahini_umang_2_0_sanjana_dhavale.jpg",
-  },
-  {
-    id: "n-20261122-janamadhyama-umang-2-0-cultural-fest",
-    title: "ಹಳಿಯಾಳ: ಕೆಎಲ್‌ಎಸ್ ವಿಡಿಐಟಿ ಉಮಂಗ್ 2.0 ಯಶಸ್ವಿ ಸಂಪನ್ನ - ಜನಮಾಧ್ಯಮ",
-    category: "Events",
-    date: "22-11-2026",
-    newspaper: "Janamadhyama",
-    image: "/newspaper/22-11-2026_janamadhyama_umang_2_0_cultural_fest.jpg",
-  },
-  {
-    id: "n-20261122-samadarshi-umang-2-0-kannada-songs-concert",
-    title: "ವಿಡಿಐಟಿಯಲ್ಲಿ ಹರಿದ ಕನ್ನಡ ಗೀತೆಗಳ ಸುಧೆ - ಸಮದರ್ಶಿ",
-    category: "Events",
-    date: "22-11-2026",
-    newspaper: "Samadarshi",
-    image: "/newspaper/22-11-2026_samadarshi_umang_2_0_kannada_concert.jpg",
-  },
-  {
-    id: "n-20261120-kannada-prabha-tanushree-bharatanatyam-award",
-    title: "ಅಂತಾರಾಷ್ಟ್ರೀಯ ಭರತನಾಟ್ಯ ಸ್ಪರ್ಧೆ: ತನುಶ್ರೀಗೆ ಪುರಸ್ಕಾರ - ಕನ್ನಡಪ್ರಭ",
-    category: "Achievements",
-    date: "20-11-2026",
-    newspaper: "Kannada Prabha",
-    image: "/newspaper/20-11-2026_kannada_prabha_tanushree_international_bharatanatyam_award.jpg",
-  },
-  {
-    id: "n-20261120-kannada-prabha-print-tanushree-bharatanatyam-award",
-    title: "ಅಂತಾರಾಷ್ಟ್ರೀಯ ಭರತನಾಟ್ಯ ಸ್ಪರ್ಧೆ: ತನುಶ್ರೀಗೆ ಪುರಸ್ಕಾರ (ಮುದ್ರಣ ಆವೃತ್ತಿ) - ಕನ್ನಡಪ್ರಭ",
-    category: "Achievements",
-    date: "20-11-2026",
-    newspaper: "Kannada Prabha",
-    image: "/newspaper/20-11-2026_kannada_prabha_print_tanushree_bharatanatyam_award.jpg",
   }
 ];
 
 export const newsColumn3 = [
+  {
+    id: "n-20261211-udayavani-pravar-hegde-entrepreneurship-vdit",
+    title: "ವಿದ್ಯಾರ್ಥಿಗಳು ಕಲ್ಪನೆಯನ್ನು ಉತ್ಪನ್ನವಾಗಿ ಪರಿವರ್ತಿಸುವತ್ತ ಶ್ರಮಿಸಲಿ: ಪ್ರವರ್ ಹೆಗಡೆ - ಉದಯವಾಣಿ",
+    category: "Events",
+    date: "11-12-2026",
+    newspaper: "Udayavani",
+    image: "/newspaper/11-12-2026_udayavani_pravar_hegde_entrepreneurship_vdit.jpg",
+  },
+  {
+    id: "n-20261210-konkana-vahini-vdit-faculty-cyber-security-achievement",
+    title: "ಸೈಬರ್ ಭದ್ರತೆ ವಿಷಯದಲ್ಲಿ ವಿಡಿಐಟಿಯ ಪ್ರಾಧ್ಯಾಪಕರಿಗೆ ಸ್ನಾತಕೋತ್ತರ ಪ್ರಮಾಣಪತ್ರ - ಕೊಂಕಣವಾಹಿನಿ",
+    category: "Achievements",
+    date: "10-12-2026",
+    newspaper: "Konkan Vahini",
+    image: "/newspaper/10-12-2026_konkana_vahini_vdit_faculty_iiit_cyber_security_pg_cert.jpg",
+  },
+  {
+    id: "n-20261210-print-vdit-faculty-cyber-security-achievement",
+    title: "ಹಳಿಯಾಳ: ವಿಡಿಐಟಿ ಪ್ರಾಧ್ಯಾಪಕರ ಸಾಧನೆ",
+    category: "Achievements",
+    date: "10-12-2026",
+    newspaper: "Print Media",
+    image: "/newspaper/10-12-2026_print_vdit_faculty_iiit_cyber_security_pg_cert.jpg",
+  },
+  {
+    id: "n-20261208-samadarshi-entrepreneurship-program-vdit",
+    title: "ಉದ್ಯಮಶೀಲತೆ ಮಾಹಿತಿ ಕಾರ್ಯಕ್ರಮ ಯಶಸ್ವಿ - ಸಮದರ್ಶಿ",
+    category: "Events",
+    date: "08-12-2026",
+    newspaper: "Samadarshi",
+    image: "/newspaper/08-12-2026_samadarshi_entrepreneurship_program_vdit.jpg",
+  },
+  {
+    id: "n-20261208-print-entrepreneurship-program-vdit",
+    title: "ಕಲ್ಪನೆಗೆ ಉತ್ಪನ್ನದ ರೂಪ ನೀಡಲು ಮುಂದಾಗಿ: ಹೆಗಡೆ",
+    category: "Events",
+    date: "08-12-2026",
+    newspaper: "Print Media",
+    image: "/newspaper/08-12-2026_print_entrepreneurship_program_vdit.jpg",
+  },
   {
     id: "n-20261204-kannada-prabha-print-cyber-crime-awareness",
     title: "ಸೈಬರ್ ವಂಚಕರಿಂದ ದೂರವಿರಿ: ಸೈಬರ್ ಅಪರಾಧಗಳ ಕುರಿತು ಜಾಗೃತಿ ಕಾರ್ಯಾಗಾರ (ಮುದ್ರಣ ಆವೃತ್ತಿ) - ಕನ್ನಡಪ್ರಭ",
@@ -161,46 +193,6 @@ export const newsColumn3 = [
     date: "23-11-2026",
     newspaper: "Udayavani",
     image: "/newspaper/23-11-2026_udayavani_umang_2_0_sanjana_dhavale.jpg",
-  },
-  {
-    id: "n-20261122-kannada-prabha-umang-2-0-cultural-fest",
-    title: "ವಿಡಿಐಟಿಯಲ್ಲಿ 'ಉಮಂಗ್ 2.0' ಸಾಂಸ್ಕೃತಿಕ ಉತ್ಸವ - ಕನ್ನಡಪ್ರಭ",
-    category: "Events",
-    date: "22-11-2026",
-    newspaper: "Kannada Prabha",
-    image: "/newspaper/22-11-2026_kannada_prabha_umang_2_0_cultural_fest.jpg",
-  },
-  {
-    id: "n-20261120-samadarshi-tanushree-bharatanatyam-award",
-    title: "ಅಂತರಾಷ್ಟ್ರೀಯ ಭರತನಾಟ್ಯ ಸ್ಪರ್ಧೆಯಲ್ಲಿ ತನುಶ್ರೀಗೆ ಪುರಸ್ಕಾರ - ಸಮದರ್ಶಿ",
-    category: "Achievements",
-    date: "20-11-2026",
-    newspaper: "Samadarshi",
-    image: "/newspaper/20-11-2026_samadarshi_tanushree_international_bharatanatyam_award.jpg",
-  },
-  {
-    id: "n-20261120-janamadhyama-tanushree-bharatanatyam-award",
-    title: "ಅಂತಾರಾಷ್ಟ್ರೀಯ ಭರತನಾಟ್ಯ ಸ್ಪರ್ಧೆ: ತನುಶ್ರೀಗೆ ಪುರಸ್ಕಾರ - ಜನಮಾಧ್ಯಮ",
-    category: "Achievements",
-    date: "20-11-2026",
-    newspaper: "Janamadhyama",
-    image: "/newspaper/20-11-2026_janamadhyama_tanushree_international_bharatanatyam_award.jpg",
-  },
-  {
-    id: "n-20261120-tarun-bharat-dr-amit-chate-fdp",
-    title: "व्यावसायिक कौशल्यवृद्धीसाठी डॉ. अमित चाटे यांचे मार्गदर्शन - तरुण भारत",
-    category: "Academic",
-    date: "20-11-2026",
-    newspaper: "Tarun Bharat",
-    image: "/newspaper/20-11-2026_tarun_bharat_dr_amit_chate_faculty_development.jpg",
-  },
-  {
-    id: "n-20261120-loka-suddi-teaching-guidance-program",
-    title: "ಬೋಧನಾ ಮಾರ್ಗದರ್ಶನ ಕಾರ್ಯಕ್ರಮ ಯಶಸ್ವಿ - ಲೋಕ ಸುದ್ದಿ",
-    category: "Academic",
-    date: "20-11-2026",
-    newspaper: "Loka Suddi",
-    image: "/newspaper/20-11-2026_loka_suddi_teaching_guidance_program.jpg",
   }
 ];
 
@@ -212,6 +204,81 @@ export const newsItems = [
 
 export const flyerItems = [
   {
+    id: "f-walmi-water-conservation-seminar-2026",
+    title: "One Day Seminar on 'Conservation of Water Bodies, Soil and Rain Water Harvesting' — Organized by WALMI Dharwad & KLS VDIT, Haliyal (11-12-2026)",
+    image: "/flyers/walmi_conservation_water_bodies_soil_rainwater_harvesting_2026.jpg",
+  },
+  {
+    id: "f-cse-value-added-courses-2026",
+    title: "Department of Computer Science & Engineering — Value Added Courses (Add-on & Online Courses through Infosys Springboard & Cisco NetAcad, Academic Year 2025-26)",
+    image: "/flyers/cse_value_added_courses_infosys_springboard_cisco_2026.jpg",
+  },
+  {
+    id: "f-kls-87th-foundation-day-2026",
+    title: "The Karnataka Law Society — 87th Foundation Day & Inaugural Function of the New Administrative Block (Chief Guest: Shri. D.K. Shivkumar, 10-12-2026)",
+    image: "/flyers/kls_87th_foundation_day_new_admin_block_2026.jpg",
+  },
+  {
+    id: "f-cse-ai-dev-tools-workshop-2026",
+    title: "One-Day Hands-on Workshop on 'AI Dev Tools' by Mr. Adeep Konnur (Founder & CEO, Sales X AI) — Organized by Dept. of CSE, CSI & ACM (10-12-2026)",
+    image: "/flyers/cse_ai_dev_tools_workshop_adeep_konnur_2026.jpg",
+  },
+  {
+    id: "f-ece-futureskills-prime-137-students-2026",
+    title: "Congratulations to 137 7th Semester ECE Students for Completing Certification Courses (Java Full Stack, Data Science, Computer Vision Onramp) on Future Skills Prime via AICTE & EduSkills (AY 2026-27)",
+    image: "/flyers/ece_137_students_futureskills_prime_certifications_2026.jpg",
+  },
+  {
+    id: "f-mech-applied-ai-amity-65-students-2026",
+    title: "Department of Mechanical Engineering — 65 7th Semester Students Successfully Completed Skill Enhancement Course on 'Applied AI: Generative, Creative and Multimodal Intelligence' (Amity University, AY 2026-27)",
+    image: "/flyers/mech_65_students_applied_ai_amity_university_2026.jpg",
+  },
+  {
+    id: "f-utthan-network-psa-2026",
+    title: "KLS VDIT Haliyal Joins the UTTHAN Network — Upscaling Tier-2 and Tier-3 Higher Education Institutions (Office of Principal Scientific Adviser to the Govt. of India, 08-12-2026)",
+    image: "/flyers/utthan_network_psa_govt_of_india_2026.jpg",
+  },
+  {
+    id: "f-ece-innovision-2026",
+    title: "INNOVISION 2026 — Project Exhibition Organized by Department of Electronics and Communication Engineering (07-12-2026)",
+    image: "/flyers/ece_project_exhibition_innovision_2026.jpg",
+  },
+  {
+    id: "f-edc-idea-to-enterprise-2026",
+    title: "From Idea to Enterprise — Interaction with an Entrepreneur: Pravar Hegde (Founder & Director, ProBharath Technologies), Entrepreneurship Development Cell (07-12-2026)",
+    image: "/flyers/edc_from_idea_to_enterprise_pravar_hegde_2026.jpg",
+  },
+  {
+    id: "f-cse-patent-iot-water-quality-2026",
+    title: "Congratulations on Publishing the Patent: 'IoT-Based Water Quality Monitoring System Using RC Boat for Aquacultural Application' — Dept. of CSE (Dr. Shankar Badiger, Dr. Venkatesh Shankar, Mr. Pranesh Kulkarni & 2025 Batch Alumni, 04-12-2026)",
+    image: "/flyers/cse_patent_iot_water_quality_monitoring_rc_boat_2026.jpg",
+  },
+  {
+    id: "f-wipro-aerospace-joshi-kushal-2026",
+    title: "Congratulations to Joshi Kushal Sudhir (Mechanical Engineering, 2027 Graduating Batch) on Being Selected in Wipro Aerospace (03-12-2026)",
+    image: "/flyers/wipro_aerospace_joshi_kushal_sudhir_mech_2026.jpg",
+  },
+  {
+    id: "f-spashtai-prepindia-career-readiness-2026",
+    title: "Introducing AI-Driven Learning for Career Readiness & Placement Success in Association with SpashtAI & PrepIndia — Training & Placement Cell (03-12-2026)",
+    image: "/flyers/spashtai_prepindia_ai_career_readiness_2026.jpg",
+  },
+  {
+    id: "f-barclays-soft-skill-training-2026",
+    title: "One Day Soft Skill Training Program by Barclays in Association with Hope Foundation — Training & Placement Cell (30-11-2026 to 12-12-2026)",
+    image: "/flyers/barclays_hope_foundation_soft_skill_training_2026.jpg",
+  },
+  {
+    id: "f-aiml-ict-academy-certificates-2026",
+    title: "Department of CSE (AI&ML) in Association with ICT Academy — Certificate Programs Completed in Honeywell, UI/UX, IBM Cyber Security, Celonis Data Mining, Infosys Data Analytics & MongoDB",
+    image: "/flyers/aiml_ict_academy_certificate_programs_2026.jpg",
+  },
+  {
+    id: "f-cse-siemens-data-science-master-2026",
+    title: "Celebrating Student Achievement — 95 Final Year CSE Students Successfully Completed Siemens Data Science Master Certification in Association with AICTE & EduSkills (2026-27)",
+    image: "/flyers/cse_siemens_data_science_master_95_students_2026.jpg",
+  },
+  {
     id: "f-cyber-crime-awareness-red-ribbon-2026",
     title: "Cyber Crime Awareness: Think Before You Click — An Awareness Talk on Cyber Crime & Digital Safety by Mr. Kiran Patil (PSI, Haliyal Police Station), Red Ribbon Club (01-12-2026)",
     image: "/flyers/cyber_crime_awareness_talk_red_ribbon_club_2026.jpg",
@@ -220,78 +287,6 @@ export const flyerItems = [
     id: "f-mech-patent-heat-transfer-2026",
     title: "Congratulations on Publishing the Patent: 'Heat transfer enhancement using multi-jet nozzle with swirl' — Mechanical Engineering Dept. (Dr. Shankar Badiger, Dr. Gururaj Hatti, Prof. Naveen Hiremath & Final Year Students, 27-11-2026)",
     image: "/flyers/mech_patent_heat_transfer_enhancement_multi_jet_nozzle_2026.jpg",
-  },
-  {
-    id: "f-best-outgoing-student-2027-announcement",
-    title: "Announcement — Best Outgoing Student of the Year 2027: Celebrating Excellence, Dedication & Outstanding Contributions (21st November 2026)",
-    image: "/flyers/best_outgoing_student_of_the_year_2027_announcement_2026.jpg",
-  },
-  {
-    id: "f-umang-2-0-concert-shri-harsha-shweta-hiremath-2026",
-    title: "UMANG 2.0 Annual Social Gathering — Live in Concert: Shri Harsha & Shweta Hiremath (20-11-2026)",
-    image: "/flyers/umang_2_0_live_in_concert_shri_harsha_shweta_hiremath_2026.jpg",
-  },
-  {
-    id: "f-umang-2-0-concert-shri-harsha-2026",
-    title: "UMANG 2.0 Annual Social Gathering — Live in Concert: Shri Harsha (20-11-2026)",
-    image: "/flyers/umang_2_0_live_in_concert_shri_harsha_2026.jpg",
-  },
-  {
-    id: "f-umang-2-0-themed-days-2026",
-    title: "UMANG 2.0 Cultural Extravaganza — Themed Days Celebration (16th – 19th November 2026)",
-    image: "/flyers/umang_2_0_themed_days_celebration_2026.jpg",
-  },
-  {
-    id: "f-eee-expert-talk-electric-motors-2026",
-    title: "Expert Talk on Recent Advancements in Electric Motors by Dr. Amarkumar Kushwaha (IIT Dharwad) — Organized by Dept. of EEE (13-11-2026)",
-    image: "/flyers/eee_expert_talk_electric_motors_2026.jpg",
-  },
-  {
-    id: "f-prepindia-sprint-5-top-10-2026",
-    title: "PrepIndia Sprint 5 — Top 10 Performers (AI Powered Career Readiness Platform) — Congratulations to 2027 Graduating Batch Outstanding Performers (11-11-2026)",
-    image: "/flyers/prepindia_sprint_5_top_10_performers_2026.jpg",
-  },
-  {
-    id: "f-sedemac-70-students-selected-2026",
-    title: "Congratulations to 70 Students from 2027 Graduating Batch (ECE & EEE) Selected in SEDEMAC Mechatronics Ltd., Pune for Internship cum Placement (07-11-2026)",
-    image: "/flyers/sedemac_mechatronics_70_students_selected_2026.jpg",
-  },
-  {
-    id: "f-hackfusion-2-0-main-2026",
-    title: "HACKFUSION 2.0 — National Level 24 Hours Hackathon (30 & 31 Oct 2026) Organized by Dept. of CSE & CSE (AIML)",
-    image: "/flyers/hackfusion_2_0_main_flyer_2026.jpg",
-    externalLink: "https://hackfusion20.vercel.app/#",
-  },
-  {
-    id: "f-hackfusion-2-0-jury-2026",
-    title: "Welcome to our Esteemed Jury Members for HACKFUSION 2.0 — National Level 24 Hours Hackathon (30 & 31 Oct 2026)",
-    image: "/flyers/hackfusion_2_0_jury_members_2026.jpg",
-    externalLink: "https://hackfusion20.vercel.app/#",
-  },
-  {
-    id: "f-dandiya-beats-2026",
-    title: "Dandiya Beats — Let's Play, Dance & Celebrate! Organized by VDIT Cultural Club (16-10-2026)",
-    image: "/flyers/dandiya_beats_cultural_club_2026.jpg",
-  },
-  {
-    id: "f-webcraft-aiml-2026",
-    title: "WebCraft: Build Your First Website — One-Day Hands-On Web Development Session by Dept of CSE (AIML), CSI & ACM (15-10-2026)",
-    image: "/flyers/webcraft_aiml_workshop_2026.jpg",
-  },
-  {
-    id: "f-eduskills-innovation-driven-institution-award-2026",
-    title: "Innovation Driven Institution Award — EduSkills Connect 2026 Next GEN Skill Conclave (Jaipur)",
-    image: "/flyers/eduskills_innovation_driven_institution_award_2026.jpg",
-  },
-  {
-    id: "f-eduskills-5-years-partnership-2026",
-    title: "Certificate of Appreciation — Celebrating 5 Years of EduSkills Partnership & CoE Programme Excellence",
-    image: "/flyers/eduskills_5_years_partnership_certificate.jpg",
-  },
-  {
-    id: "f-iic-3-5-star-rank-2024-25",
-    title: "Institution Innovation Council (IIC 7.0) — 3.5 Star / 5 Star Rank Award for Innovational & Entrepreneurial (I&E) Activities (Academic Year 2024-25)",
-    image: "/flyers/iic_3_5_star_rank_2024_25.jpg",
   }
 ];
 

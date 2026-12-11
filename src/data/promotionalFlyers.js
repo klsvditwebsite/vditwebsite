@@ -6,6 +6,15 @@
 
 export const promotionalFlyers = [
   {
+    id: "utthan-network-psa-2026",
+    title: "KLS VDIT Haliyal Joins the UTTHAN Network — Upscaling Tier-2 and Tier-3 Higher Education Institutions",
+    image: "/flyers/utthan_network_psa_govt_of_india_2026.jpg",
+    alt: "KLS VDIT Haliyal — We are delighted to be a part of the UTTHAN network (Upscaling Tier-2 and Tier-3 Higher Education Institutions for Holistic Advancement of the Nation)",
+    tag: "National Recognition",
+    link: "/announcement/utthan-network-2026",
+    linkText: "View Announcement"
+  },
+  {
     id: "eduskills-innovation-award-2026",
     title: "Innovation Driven Institution Award — EduSkills Connect 2026",
     image: "/flyers/eduskills_innovation_driven_institution_award_2026.jpg",
